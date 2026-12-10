@@ -16,3 +16,8 @@ Mañana: proyecto del fin de semana.
 Hoy hice la estructura de la Parte 1 y el commit 26d6f40.
 Aprendi git log y a salir con q.
 Mañana: Parte 2 y Fase 1 OSI/IP.
+# Diario - Dia 3 - 9 dic
+- Cheatsheet subida a fase-0-base/git-cheatsheet.md, commit 4881f5e
+- README portada nueva, commit 89c4fe6
+- Notion sincronizado laptop y celular, tarea 154 marcada
+- Repo: 8 commits, Parte 1 y Parte 2 cerradas. Siguiente: Fase 1 OSI/IP
