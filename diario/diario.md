@@ -21,3 +21,8 @@ Mañana: Parte 2 y Fase 1 OSI/IP.
 - README portada nueva, commit 89c4fe6
 - Notion sincronizado laptop y celular, tarea 154 marcada
 - Repo: 8 commits, Parte 1 y Parte 2 cerradas. Siguiente: Fase 1 OSI/IP
+# Diario - Dia 4 - 10 dic
+- OSI 7 capas, mnemonico FERTSPA
+- IP: IPv4, privada 192.168.x.x, publica, gateway, DNS
+- ping -c 4 8.8.8.8: 4 recibidos, 0% perdida, 17 ms
+- Apuntes subidos, commit 03e2ccd. Repo: 10 commits, tarea 164 marcada
